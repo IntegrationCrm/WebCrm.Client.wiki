@@ -1,5 +1,3 @@
-# Getting Started Guide
-
 ## What is WebCrm.Client
 
 Why use WebCrm.Client
@@ -12,14 +10,14 @@ You must enable the API to begin use. See the page how to enable WebCrm for API 
 
 Having enabled the API, you should now have a dbCode, username and password. These are all you need to configure WebCrm.Client
 
-How do I use WebCrm.Client
+## How do I use WebCrm.Client
 
 WebCrm Client is configured by initialising the context with the correct credentials and then optionally configuring any mappings. 
 Initialisation is an expensive operations and should therefore be performed on start-up. 
 
 To initialise, call the Initialise method of the Context object as follows: 
 
-Context.Initialise("cm25202tRCWof", "markhoxtontech", "markhoxtontech");
+    Context.Initialise("dbncode", "username", "password");
 
 The Repository<T> object is used to access Web Crm data where T is one of the built in WebCrm entities. 
 
@@ -27,7 +25,7 @@ The following code creates an instance of a WebCrm repository for the Organisati
 
     var organisationRepository = new Repository<Organisation>();
 
-# Where do I configure WebCrm.Client?
+## Where do I configure WebCrm.Client?
 
 If you're using the static Mapper method, configuration should only happen once per AppDomain. That means the best place to put the configuration code is in application startup, such as the Global.asax file for ASP.NET applications. Typically, the configuration bootstrapper class is in its own class, and this bootstrapper class is called from the startup method. The bootstrapper class should call Mapper.Initialize to configure the type maps.
 

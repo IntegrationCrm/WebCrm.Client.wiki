@@ -1,26 +1,10 @@
 # Getting Started Guide
 
-A Client Library for WebCrm
-
-WebCrm.Client is a client data access library for Web Crm, the customisable online CRM system. WebCrm.Client provides strongly-typed object-orientated access to the Web Crm API, allowing the base entities to be extended and mappings configured using a fluent interface. 
-
-General Features
-
-- Built-in repositories and definitions for all base Web Crm entities
-- Add, Update, Get and Document Upload
-- Connection and Session management
-- Extend base entities using custom field mappings
-- Support for lookup fields
- 
-
- 
- 
-What is WebCrm.Client
-
+## What is WebCrm.Client
 
 Why use WebCrm.Client
 
-Getting started
+## Getting started
 
 In order to use WebCrm.Client you must have an account with WebCrm. You can create a free trial account at www.webcrm.com/uk 
 
